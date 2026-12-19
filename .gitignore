@@ -1,0 +1,13 @@
+# Third-party tools and assets: downloaded locally, never committed
+vendor/
+node_modules/
+viewer/dist/
+# Raw renders and scratch output
+renders/
+build/
+*.blend1
+.DS_Store
+# Local tool state
+.serena/
+.claude/settings.local.json
+__pycache__/
