@@ -12,7 +12,7 @@ A realistic 3D study model of the wilderness Tabernacle, its courtyard and the h
 - a linen covering draped over a mock-up of the panel frames;
 - exported to glTF and shown in a browser viewer with layer switches.
 
-M0 passed. The whole build runs headless in about a minute. The viewer renders a 1440p frame in under 1 ms on an RTX 3060 Ti.
+M0 passed. The whole build runs headless in about a minute. At 1440p on an RTX 3060 Ti this small test scene renders well inside the 8 ms frame budget. There are no post-effects yet, so that is not a measure of the finished model.
 
 | Priest (Cycles preview) | Linen over test frames |
 |---|---|
@@ -55,4 +55,5 @@ npm --prefix viewer run dev
 
 - [MakeHuman](http://www.makehumancommunity.org/) / MPFB 2 (GPL-3.0). The add-on is used to generate the human; it is not redistributed here.
 - MakeHuman asset packs: system assets, skins02, bodyparts05, hair01, eyebrows01, eyelashes01. All CC0.
+  - Beard "viking" by Rehman Polanski; skin "old eurasian male" by onlytheghosts; hair short02, eyebrow001, eyelashes01 and high-poly eyes from the MakeHuman team.
 - [three.js](https://threejs.org/) (MIT) and [Vite](https://vite.dev/) (MIT).
